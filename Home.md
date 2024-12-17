@@ -1,5 +1,3 @@
-Pourquoi créer un serveur multi-terminologies ?
-
 Dans le but de poursuivre sa mission, l’ANS, se dote d’un serveur multi-terminologies afin d’assurer un service de publication des terminologies public et gratuit via un guichet unique.
 
 La mise en œuvre de ce serveur multi-terminologies permet à l’ANS de répondre aux enjeux de :
